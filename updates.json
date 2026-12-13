@@ -3,9 +3,9 @@
     "@rayatauto": {
       "updates": [
         {
-          "version": "1.15",
-          "update_link": "https://github.com/myalsh2030/rayatauto/releases/download/v1.15/rayatauto-1.15.xpi",
-          "update_hash": "sha256:a5cca86e37278359b6a214aa9a61b110e519706f5ba7b5fc744a4b9aa34d4769",
+          "version": "1.16",
+          "update_link": "https://github.com/myalsh2030/rayatauto/releases/download/v1.16/rayatauto-1.16.xpi",
+          "update_hash": "sha256:324dfd897e9d35769efede2791d3a9d4631b7b7d5d358856b2c6a25a53f50e41",
           "applications": { "gecko": { "strict_min_version": "140.0" } }
         }
       ]
